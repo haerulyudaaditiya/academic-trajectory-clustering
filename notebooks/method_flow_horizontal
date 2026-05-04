@@ -1,0 +1,18 @@
+digraph {
+	graph [dpi=300]
+	bgcolor=white nodesep=0.8 rankdir=LR ranksep=1.0
+	node [color=black fillcolor=white fontname=Helvetica fontsize=10 shape=rectangle style=rounded]
+	A [label="Data
+Acquisition"]
+	B [label="Data
+Preprocessing"]
+	C [label="Feature
+Engineering"]
+	D [label=Clustering]
+	E [label=Evaluation]
+	edge [arrowsize=0.7 color=black]
+	A -> B
+	B -> C
+	C -> D
+	D -> E
+}
